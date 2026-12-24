@@ -1,0 +1,83 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            form {
+                border: 2px solid red;
+                padding: 20px;
+
+            }
+
+            .first,
+            .last {
+                margin-bottom: 10px;
+            }
+            .gender,
+            .dob {
+                margin-bottom: 5px;
+            }
+
+            .dob {
+                background-color: #808080;
+                padding: 5px;
+            }
+            .btn {
+                text-align: center;
+                margin-top: 15px;
+            }
+        </style>
+    </head>
+    <body>
+        <form action="">
+            <div class="first">
+                <label for="">First Name: </label>
+                <input
+                    type="text"
+                    name=""
+                    placeholder="Enter First Name"
+                    id=""
+                />
+            </div>
+            <div class="last">
+                <label for="">Last Name: </label>
+                <input
+                    type="text"
+                    name=""
+                    placeholder="Enter Last Name"
+                    id=""
+                />
+            </div>
+
+            <div class="gender">
+                <label for="">Gender: </label>
+                <input type="radio" name="Gender" value="Male" id="" /> Male
+                <input type="radio" name="Gender" value="Female" id="" /> Female
+            </div>
+            <div class="dob">
+                <label for="">DOB: </label>
+                <input type="date" />
+            </div>
+            <div class="courses">
+                <label for="">Courses: </label>
+                <select name="" id="">
+                    <option value="AIML">AIML</option>
+                    <option value="CSE">CSE</option>
+                    <option value="DS">DS</option>
+                </select>
+            </div>
+            <div class="hobbies">
+                <label>Hobbies:</label>
+                <input type="checkbox" name="hobbies" value="reading" /> Reading
+
+                <input type="checkbox" name="hobbies" value="writing" /> Writing
+
+                <input type="checkbox" name="hobbies" value="singing" /> Singing
+            </div>
+            <div class="btn">
+                <button>OK</button>
+            </div>
+        </form>
+    </body>
+</html>
