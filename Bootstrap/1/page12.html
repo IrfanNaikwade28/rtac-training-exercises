@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="page12.css" />
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <title>Collection Report</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="/images/icon.png" width="80px" height="auto" alt="" />
+
+            <div class="list-box-logo">
+                <label>Mobile Collection & payments</label>
+                <img src="/images/down.svg" width="14px" height="auto" alt="" />
+            </div>
+        </div>
+
+        <div class="menu-options">
+            <div class="list-box">
+                <label>Home</label>
+            </div>
+
+            <div class="list-box">
+                <label>Agents</label>
+            </div>
+
+            <div class="list-box">
+                <label>Accounts</label>
+                <img src="/images/down.svg" width="14px" height="auto" alt="" />
+            </div>
+
+            <div class="list-box">
+                <label>Micro Finance</label>
+                <img src="/images/down.svg" width="14px" height="auto" alt="" />
+            </div>
+
+            <div class="list-box active-menu">
+                <label>Reports</label>
+            </div>
+        </div>
+
+        <div class="right-section">
+            <div class="shortcut-field">
+                <img src="/images/shortcuts.svg" width="30px" height="auto" alt="" />
+                <input type="text" placeholder="Shortcuts for Quick Nav" />
+            </div>
+
+            <div class="side-options">
+                <img src="/images/info.svg" alt="" />
+                <img src="/images/setting.svg" alt="" />
+                <img src="/images/noti.svg" alt="" />
+            </div>
+
+            <div class="profile-icon">
+                <img src="/images/user.svg" width="50px" height="auto" alt="" />
+            </div>
+        </div>
+    </header>
+
+    <div class="directory">
+        <span>Home ></span>
+        <span>Reports ></span>
+        <span>Collection Report</span>
+    </div>
+
+    <div class="collection-filter">
+        <button class="btn btn-primary" type="button">
+            Show Filter
+            <i class="bi bi-funnel"></i>
+        </button>
+    </div>
+
+    <div class="collection-container">
+
+        <div class="collection-card">
+
+            <!-- Summary Section -->
+            <div class="collection-summary">
+
+                <div class="collection-summary-item agent-info">
+                    <i class="bi bi-person"></i>
+
+                    <div>
+                        <span>Agent</span>
+                        <strong>Raj (Main Agent)</strong>
+                    </div>
+                </div>
+
+                <div class="collection-summary-item">
+                    <i class="bi bi-file-earmark-bar-graph"></i>
+
+                    <div>
+                        <span>Records</span>
+                        <strong>6</strong>
+                    </div>
+                </div>
+
+                <div class="collection-summary-item">
+                    <i class="bi bi-cash-coin"></i>
+
+                    <div>
+                        <span>Amount</span>
+                        <strong>775</strong>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="table-responsive">
+
+                <table class="collection-table">
+
+                    <thead>
+                        <tr>
+                            <th>Date & Time</th>
+                            <th>Branch</th>
+                            <th>Agent</th>
+                            <th>Account Name</th>
+                            <th>A/c.Number</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>14/11/2021 12:51:52 pm</td>
+                            <td>Solapur</td>
+                            <td>Raj (Main Agent)</td>
+                            <td>ANANDE HANUMAN B</td>
+                            <td>49000823</td>
+                            <td>100 CR</td>
+                            <td>
+                                <span class="collection-status posted">Posted</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>14/11/2021 12:51:52 pm</td>
+                            <td>Solapur</td>
+                            <td>Raj (Main Agent)</td>
+                            <td>TAWAR PRADIP PAR</td>
+                            <td>49000331</td>
+                            <td>50 CR</td>
+                            <td>
+                                <span class="collection-status posted">Posted</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>14/11/2021 12:51:52 pm</td>
+                            <td>Solapur</td>
+                            <td>Raj (Main Agent)</td>
+                            <td>Chavan Pavan Roh</td>
+                            <td>49000521</td>
+                            <td>200 CR</td>
+                            <td>
+                                <span class="collection-status posted">Posted</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>14/11/2021 12:51:52 pm</td>
+                            <td>Solapur</td>
+                            <td>Raj (Main Agent)</td>
+                            <td>Desmuk Sudakar M</td>
+                            <td>49000322</td>
+                            <td>200 CR</td>
+                            <td>
+                                <span class="collection-status posted">Posted</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>14/11/2021 12:51:52 pm</td>
+                            <td>Solapur</td>
+                            <td>Raj (Main Agent)</td>
+                            <td>Deshmukh Jayashr</td>
+                            <td>24161771</td>
+                            <td>4,300</td>
+                            <td>
+                                <span class="collection-status voided">Voided</span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+</html>

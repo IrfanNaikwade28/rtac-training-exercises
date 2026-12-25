@@ -1,0 +1,438 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="page7.css" />
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+            crossorigin="anonymous"
+        />
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+            crossorigin="anonymous"
+        ></script>
+        <title>Document</title>
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <img src="/images/icon.png" width="80px" height="auto" alt="" />
+                <div class="list-box-logo">
+                    <label for="">Mobile Collection & payments</label>
+                    <img
+                        src="/images/down.svg"
+                        width="14px"
+                        height="auto"
+                        alt=""
+                    />
+                </div>
+            </div>
+            <div class="menu-options">
+                <div class="list-box">
+                    <label for="">Home</label>
+                </div>
+                <div class="list-box">
+                    <label for="">Agents</label>
+                </div>
+                <div class="list-box">
+                    <label for="">Accounts</label>
+                    <img
+                        src="/images/down.svg"
+                        width="14px"
+                        height="auto"
+                        alt=""
+                    />
+                </div>
+                <div class="list-box">
+                    <label for="">Micro Finance</label>
+                    <img
+                        src="/images/down.svg"
+                        width="14px"
+                        height="auto"
+                        alt=""
+                    />
+                </div>
+                <div class="list-box">
+                    <label for="">Reports</label>
+                </div>
+            </div>
+            <div class="right-section">
+                <div class="shortcut-field">
+                    <img
+                        src="/images/shortcuts.svg"
+                        width="30px"
+                        height="auto"
+                        alt=""
+                    />
+                    <input type="text" placeholder="Shortcuts for Quick Nav" />
+                </div>
+                <div class="side-options">
+                    <img src="/images/info.svg" alt="" />
+                    <img src="/images/setting.svg" alt="" />
+                    <img src="/images/noti.svg" alt="" />
+                </div>
+                <div class="profile-icon">
+                    <img
+                        src="/images/user.svg"
+                        width="50px"
+                        height="auto"
+                        alt=""
+                    />
+                </div>
+            </div>
+        </header>
+
+        <div class="directory">
+            <span>Home ></span>
+            <span>Agents</span>
+        </div>
+        <div class="filterSect">
+            <div class="branch-select-field">
+                <label for="">Select Branch</label>
+                <select name="" id="">
+                    <option value="">Kolhapur</option>
+                    <option value="">Ichalkaranji</option>
+                    <option value="">Solapur</option>
+                    <option value="">Satara</option>
+                </select>
+                <div class="license-status">
+                    <span>Licence Status</span>
+                    <div class="status status-1">Purchased <span>3</span></div>
+                    <div class="status status-2">Used <span>3</span></div>
+                </div>
+            </div>
+            <div class="add-agent">
+                <button
+                    class="btn btn-primary"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasExample"
+                    aria-controls="offcanvasExample"
+                >
+                    <span>+</span>Add Agent
+                </button>
+            </div>
+        </div>
+        <div class="agent-table-container">
+            <div class="agent-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Agent Name</th>
+                            <th>City</th>
+                            <th>Data Transferred on</th>
+                            <th>Mobile Status</th>
+                            <th>Block Status</th>
+                            <th>Grace Days</th>
+                            <th>GPS Status</th>
+                            <th>Agent Limit</th>
+                            <th>Disable Payments</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Raj Sharma</td>
+                            <td>Solapur</td>
+                            <td>01/7/2021</td>
+                            <td><span class="status-no">No</span></td>
+                            <td>No</td>
+                            <td>1</td>
+                            <td>Route & Transaction</td>
+                            <td>10,000</td>
+                            <td class="danger">Yes</td>
+                            <td><button class="action-btn">⋯</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Dhiraj Tamankar</td>
+                            <td>Kolapur</td>
+                            <td>12/6/2021</td>
+                            <td>Registered</td>
+                            <td>No</td>
+                            <td>3</td>
+                            <td>Route & Transaction</td>
+                            <td>10,000</td>
+                            <td>No</td>
+                            <td><button class="action-btn">⋯</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Ashish Nair</td>
+                            <td>Solapur</td>
+                            <td>12/6/2021</td>
+                            <td><span class="status-no">No</span></td>
+                            <td><span class="status-no">Yes</span></td>
+                            <td>1</td>
+                            <td>Route & Transaction</td>
+                            <td>10,000</td>
+                            <td class="danger">Yes</td>
+                            <td><button class="action-btn">⋯</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Manish Patel</td>
+                            <td>Kolapur</td>
+                            <td>12/6/2021</td>
+                            <td><span class="status-no">No</span></td>
+                            <td>No</td>
+                            <td>9</td>
+                            <td>Route & Transaction</td>
+                            <td>2,000</td>
+                            <td>No</td>
+                            <td><button class="action-btn">⋯</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Raj Sharma</td>
+                            <td>Kolapur</td>
+                            <td>12/6/2021</td>
+                            <td>Registered</td>
+                            <td>No</td>
+                            <td>13</td>
+                            <td>Route & Transaction</td>
+                            <td>4,300</td>
+                            <td>No</td>
+                            <td><button class="action-btn">⋯</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Rishi Ranka</td>
+                            <td>Kolapur</td>
+                            <td>5/4/2021</td>
+                            <td>Registered</td>
+                            <td>No</td>
+                            <td>4</td>
+                            <td>Route & Transaction</td>
+                            <td>10,000</td>
+                            <td>Yes</td>
+                            <td><button class="action-btn">⋯</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Hihal Shah</td>
+                            <td>Kolapur</td>
+                            <td>1/4/2021</td>
+                            <td><span class="status-no">No</span></td>
+                            <td><span class="status-no">Yes</span></td>
+                            <td>1</td>
+                            <td>Route & Transaction</td>
+                            <td>8,90</td>
+                            <td>No</td>
+                            <td><button class="action-btn">⋯</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Paresh Shedgonkar</td>
+                            <td>Kolapur</td>
+                            <td>16/1/2021</td>
+                            <td><span class="status-no">No</span></td>
+                            <td>No</td>
+                            <td>3</td>
+                            <td>Route & Transaction</td>
+                            <td>2,311</td>
+                            <td>Yes</td>
+                            <td><button class="action-btn">⋯</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>Raj Sharma</td>
+                            <td>Solapur</td>
+                            <td>07/12/2020</td>
+                            <td><span class="status-no">No</span></td>
+                            <td>No</td>
+                            <td>1</td>
+                            <td>Route & Transaction</td>
+                            <td>10,000</td>
+                            <td>Yes</td>
+                            <td><button class="action-btn">⋯</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="agent-footer">
+            <div class="result-count">Showing 1 to 10 of 50 entries</div>
+            <div class="table-pages-counter">
+                <button>< Prev</button>
+                <div class="pages-counter">
+                    <span>1</span>
+                    <span>2</span>
+                    <span>3</span>
+                </div>
+                <button>Next ></button>
+            </div>
+        </div>
+
+        <div
+            class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="offcanvasExample"
+            aria-labelledby="offcanvasExampleLabel"
+        >
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasExampleLabel">
+                    Add / Update Agent
+                </h5>
+                <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="offcanvas"
+                    aria-label="Close"
+                ></button>
+            </div>
+            <div class="offcanvas-body">
+                <div>
+                    <form class="row g-3">
+                        <div class="col-md-7">
+                            <label for="inputEmail4" class="form-label"
+                                >Name</label
+                            >
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="inputEmail4"
+                            />
+                        </div>
+                        <div class="col-md-5">
+                            <label for="inputState" class="form-label"
+                                >Type</label
+                            >
+                            <select id="inputState" class="form-select">
+                                <option selected>Choose...</option>
+                                <option>Agent</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label for="inputAddress" class="form-label"
+                                >Address</label
+                            >
+                            <textarea
+                                class="form-control"
+                                aria-label="With textarea"
+                            ></textarea>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="inputCity" class="form-label"
+                                >Phone</label
+                            >
+                            <input
+                                type="number"
+                                class="form-control"
+                                id="inputCity"
+                            />
+                        </div>
+                        <div class="col-md-6">
+                            <label for="inputEmail4" class="form-label"
+                                >Email</label
+                            >
+                            <input
+                                type="email"
+                                class="form-control"
+                                id="inputEmail4"
+                            />
+                        </div>
+                        <div class="col-md-6">
+                            <label for="inputZip" class="form-label"
+                                >CBS Code</label
+                            >
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="inputZip"
+                            />
+                        </div>
+                        <div class="col-2">
+                            <div class="d-flex flex-column">
+                                <label class="form-check-label" for="gridCheck">
+                                    Block
+                                </label>
+                                <input
+                                    class="form-check-input"
+                                    type="checkbox"
+                                    id="gridCheck"
+                                />
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <label for="inputState" class="form-label"
+                                >GPS Settings</label
+                            >
+                            <select id="inputState" class="form-select">
+                                <option selected>Choose...</option>
+                                <option>Only Route</option>
+                            </select>
+                        </div>
+                        <div class="col-md-7">
+                            <label for="inputEmail4" class="form-label"
+                                >Grace Days</label
+                            >
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="inputEmail4"
+                            />
+                        </div>
+                        <div class="col-md-5">
+                            <label for="inputState" class="form-label"
+                                >Agent is team leader</label
+                            >
+                            <select id="inputState" class="form-select">
+                                <option selected>Choose...</option>
+                                <option>Yes</option>
+                                <option>NO</option>
+                            </select>
+                        </div>
+                        <div class="col-md-5">
+                            <label for="inputState" class="form-label"
+                                >Team Leader</label
+                            >
+                            <select id="inputState" class="form-select">
+                                <option selected>Choose...</option>
+                                <option>Irfan Naikwade</option>
+                                <option>Sandesh Pol</option>
+                                <option>No Leader</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex flex-column">
+                                <label class="form-check-label" for="gridCheck">
+                                    Printer
+                                </label>
+                                <input
+                                    class="form-check-input"
+                                    type="checkbox"
+                                    id="gridCheck"
+                                />
+                            </div>
+                        </div>
+                        <div class="col-12 d-flex gap-3">
+                            <button
+                                type="submit"
+                                class="btn text-white px-5 py-2"
+                                style="
+                                    background-color: #084F78;
+                                    min-width: 102px;
+                                "
+                            >
+                                Save
+                            </button>
+
+                            <button
+                                type="button"
+                                class="btn btn-outline-secondary px-5 py-2"
+                                style="min-width: 102px"
+                            >
+                                Cancel
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

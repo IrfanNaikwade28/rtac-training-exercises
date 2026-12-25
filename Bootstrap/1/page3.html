@@ -1,0 +1,270 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+        <script
+            type="module"
+            src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+            crossorigin="anonymous"
+        ></script>
+        <title>Document</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                background-color: #ffffff;
+            }
+            header {
+                display: flex;
+                justify-content: space-between;
+                background-color: #13175b;
+                height: 80px;
+                padding: 0 40px;
+            }
+            .logo {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                font-size: 30px;
+                font-weight: 600;
+            }
+            .menu-options {
+                display: flex;
+                gap: 30px;
+            }
+            .menu-options .menus {
+                display: flex;
+                gap: 20px;
+                align-items: center;
+            }
+            .menu-options .menus img {
+                width: 30px;
+                height: auto;
+            }
+            .menu-options .profile {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-left: 1px solid rgba(255, 255, 255, 0.2);
+                padding: 0 20px;
+            }
+            main {
+                padding: 80px 50px;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 30px;
+            }
+            .card {
+                flex: 0 1 250px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <img
+                    src="/images/icon.png"
+                    width="100px"
+                    height="auto"
+                    alt=""
+                />
+                <span>Ultimus</span>
+            </div>
+            <div class="menu-options">
+                <div class="menus">
+                    <img src="/images/info.svg" alt="" />
+                    <img src="/images/setting.svg" alt="" />
+                    <img src="/images/noti.svg" alt="" />
+                </div>
+                <div class="profile">
+                    <img
+                        src="/images/user.svg"
+                        width="40px"
+                        height="auto"
+                        alt=""
+                    />
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div
+                class="card bg-white shadow-sm rounded-3 border border-light w-25"
+            >
+                <div class="card-body p-4">
+                    <div
+                        class="rounded-circle d-flex align-items-center justify-content-center mb-3"
+                        style="
+                            width: 60px;
+                            height: 60px;
+                            background-color: rgba(0, 0, 0, 0.1);
+                        "
+                    >
+                        <img
+                            src="/images/collection.svg"
+                            alt="Collection"
+                            width="40px"
+                            height="auto"
+                        />
+                    </div>
+
+                    <h6 class="card-title fw-bold text-dark mb-2">
+                        Filed Collection<br />and Payments
+                    </h6>
+
+                    <p class="card-text text-secondary small mb-0">
+                        Co-operative Credit Societies and Nidhi Companies
+                        collection
+                    </p>
+                </div>
+            </div>
+            <div
+                class="card bg-white shadow-sm rounded-3 border border-light w-25"
+            >
+                <div class="card-body p-4">
+                    <div
+                        class="rounded-circle d-flex align-items-center justify-content-center mb-3"
+                        style="
+                            width: 60px;
+                            height: 60px;
+                            background-color: rgba(0, 0, 0, 0.1);
+                        "
+                    >
+                        <img
+                            src="/images/crm.svg"
+                            alt="CRM"
+                            width="40px"
+                            height="auto"
+                        />
+                    </div>
+
+                    <h6 class="card-title fw-bold text-dark mb-2">CRM</h6>
+
+                    <p class="card-text text-secondary small mb-0">
+                        Co-operative Credit Societies and Nidhi Companies
+                        collection
+                    </p>
+                </div>
+            </div>
+            <div
+                class="card bg-white shadow-sm rounded-3 border border-light w-25"
+            >
+                <div class="card-body p-4">
+                    <div
+                        class="rounded-circle d-flex align-items-center justify-content-center mb-3"
+                        style="
+                            width: 60px;
+                            height: 60px;
+                            background-color: rgba(0, 0, 0, 0.1);
+                        "
+                    >
+                        <img
+                            src="/images/credit.svg"
+                            alt="Credit Information"
+                            width="40px"
+                            height="auto"
+                        />
+                    </div>
+
+                    <h6 class="card-title fw-bold text-dark mb-2">
+                        Credit<br />Information
+                    </h6>
+
+                    <p class="card-text text-secondary small mb-0">
+                        Co-operative Credit Societies and Nidhi Companies
+                        collection
+                    </p>
+                </div>
+            </div>
+            <div
+                class="card bg-white shadow-sm rounded-3 border border-light w-25"
+            >
+                <div class="card-body p-4">
+                    <div
+                        class="rounded-circle d-flex align-items-center justify-content-center mb-3"
+                        style="
+                            width: 60px;
+                            height: 60px;
+                            background-color: rgba(0, 0, 0, 0.1);
+                        "
+                    >
+                        <img
+                            src="/images/gold.svg"
+                            alt="Gold Loan"
+                            width="40px"
+                            height="auto"
+                        />
+                    </div>
+
+                    <h6 class="card-title fw-bold text-dark mb-2">Gold Loan</h6>
+
+                    <p class="card-text text-secondary small mb-0">
+                        Co-operative Credit Societies and Nidhi Companies
+                        collection
+                    </p>
+                </div>
+            </div>
+            <div
+                class="card bg-white shadow-sm rounded-3 border border-light w-25"
+            >
+                <div class="card-body p-4">
+                    <div
+                        class="rounded-circle d-flex align-items-center justify-content-center mb-3"
+                        style="
+                            width: 60px;
+                            height: 60px;
+                            background-color: rgba(0, 0, 0, 0.1);
+                        "
+                    >
+                        <img
+                            src="/images/dms.svg"
+                            alt="DMS"
+                            width="40px"
+                            height="auto"
+                        />
+                    </div>
+
+                    <h6 class="card-title fw-bold text-dark mb-2">DMS</h6>
+
+                    <p class="card-text text-secondary small mb-0">
+                        Co-operative Credit Societies and Nidhi Companies
+                        collection
+                    </p>
+                </div>
+            </div>
+            <div
+                class="card bg-white shadow-sm rounded-3 border border-light w-25"
+            >
+                <div class="card-body p-4">
+                    <div
+                        class="rounded-circle d-flex align-items-center justify-content-center mb-3"
+                        style="
+                            width: 60px;
+                            height: 60px;
+                            background-color: rgba(0, 0, 0, 0.1);
+                        "
+                    >
+                        <img
+                            src="/images/admin.svg"
+                            alt="ADMIN"
+                            width="40px"
+                            height="auto"
+                        />
+                    </div>
+
+                    <h6 class="card-title fw-bold text-dark mb-2">ADMIN</h6>
+
+                    <p class="card-text text-secondary small mb-0">
+                        Co-operative Credit Societies and Nidhi Companies
+                        collection
+                    </p>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
