@@ -1,0 +1,288 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: "Roboto", sans-serif !important;
+}
+
+header {
+    background: #000428; /* fallback for old browsers */
+    background: -webkit-linear-gradient(
+        to right,
+        #004e92,
+        #000428
+    ); /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(
+        to right,
+        #004e92,
+        #000428
+    ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    height: 80px;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    overflow: hidden;
+    padding: 0 30px;
+}
+.logo {
+    display: flex;
+    border-right: 1px solid rgba(255, 255, 255, 0.3);
+    gap: 5px;
+    padding: 10px;
+}
+.list-box-logo {
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding-right: 10px;
+    font-weight: 500;
+}
+.menu-options {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.list-box {
+    color: white;
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    gap: 5px;
+}
+.list-box::after {
+    content: "";
+    border-right: 1px solid rgba(255, 255, 255, 0.3);
+    height: 30px;
+    padding-right: 30px;
+}
+.list-box:last-child::after {
+    border-right: none;
+}
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 80px;
+}
+.shortcut-field {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 4px;
+    width: 220px;
+    height: 40px;
+}
+.shortcut-field input {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: white;
+    font-size: 18px;
+    width: 100%;
+}
+.shortcut-field input::placeholder {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.6);
+}
+.side-options {
+    display: flex;
+    gap: 30px;
+    padding-left: 20px;
+}
+.side-options img {
+    width: 30px;
+    height: auto;
+}
+.profile-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+}
+.profile-icon::before {
+    content: "";
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+    height: 80px;
+    padding-left: 50px;
+}
+.directory {
+    font-size: 14px;
+    padding: 10px 50px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+.directory:last-child {
+    color: grey;
+}
+.filterSect {
+    display: flex;
+    padding: 10px 50px;
+    align-items: center;
+    justify-content: space-between;
+}
+.branch-select-field {
+    font-size: 16px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.branch-select-field select {
+    height: 30px;
+    width: 200px;
+}
+.license-status {
+    display: flex;
+    padding-left: 20px;
+    align-items: center;
+    gap: 20px;
+}
+.license-status > span:first-child {
+    font-weight: 500;
+}
+.license-status .status {
+    width: 150px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    color: white;
+    border-radius: 4px;
+}
+.license-status .status-1 {
+    background-color: #006fe1;
+}
+.license-status .status-2 {
+    background-color: #069a67;
+}
+.add-agent button {
+    font-family: "Roboto", sans-serif !important;
+    display: flex;
+    align-items: center;
+    background-color: #084d77;
+    color: white;
+    padding: 0px 15px;
+    gap: 10px;
+    font-size: 12;
+    font-weight: 500;
+    border-radius: 4px;
+}
+.add-agent button span {
+    font-size: 26px;
+    font-weight: 300;
+}
+.agent-table-container {
+    display: flex;
+    padding: 10px 50px;
+    align-items: center;
+    justify-content: center;
+}
+.agent-table {
+    display: flex;
+    padding: 10px 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    width: 100%;
+    overflow-x: auto;
+}
+.agent-table table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: 13px;
+    text-align: left;
+}
+.agent-table table thead th {
+    color: #888;
+    font-weight: 600;
+    padding: 12px 0px;
+    border-bottom: 4px solid #0b3f6f;
+}
+.agent-table table tbody tr {
+    height: 65px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+.agent-table .action-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.15);
+    color: #555;
+    font-size: 16px;
+}
+.agent-table th:nth-child(1) {
+    width: 12%;
+}
+.agent-table th:nth-child(2) {
+    width: 8%;
+}
+.agent-table th:nth-child(3) {
+    width: 12%;
+}
+.agent-table th:nth-child(4) {
+    width: 10%;
+}
+.agent-table th:nth-child(5) {
+    width: 8%;
+}
+.agent-table th:nth-child(6) {
+    width: 8%;
+}
+.agent-table th:nth-child(7) {
+    width: 14%;
+}
+.agent-table th:nth-child(8) {
+    width: 10%;
+}
+.agent-table th:nth-child(9) {
+    width: 11%;
+}
+.agent-table th:nth-child(10) {
+    width: 7%;
+}
+.agent-footer{
+    display:flex;
+    justify-content: space-between;
+    padding: 10px 50px;
+}
+.result-count{
+    color:#888;
+    font-size:14px;
+}
+.table-pages-counter{
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.table-pages-counter button{
+    background-color: transparent;
+    border:none;
+    color:#555;
+}
+.table-pages-counter > button:last-child{
+    color:#2A4583;
+}
+.table-pages-counter .pages-counter{
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    gap:20px;
+}
+.table-pages-counter .pages-counter > span{
+    color:#555;
+}
+.table-pages-counter .pages-counter > span:first-child{
+    background-color: #2A4583;
+    color:#ffffff;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
